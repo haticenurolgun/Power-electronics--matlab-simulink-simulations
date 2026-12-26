@@ -1,0 +1,94 @@
+# Power Electronics Simulations with MATLAB/Simulink
+
+A collection of power electronics circuit simulations developed in **MATLAB/Simulink** as part of my Electrical and Electronics Engineering studies. The repository focuses on modeling AC-to-DC rectifiers and DC-to-AC inverters, analyzing switching behavior, and examining voltage and current waveforms under different operating and load conditions.
+
+## Overview
+
+The goal of this repository is to connect the theoretical principles of power electronics with practical circuit simulation. Each model is intended to help explore how semiconductor devices, circuit topology, switching conditions, and load characteristics affect power conversion.
+
+The collection is designed to grow as additional simulation projects are developed.
+
+## Topics and Model Categories
+
+The repository focuses on the following areas as the relevant models are added:
+
+| Category | Study Topics |
+| --- | --- |
+| Single-phase rectifiers | Half-wave and full-wave AC-to-DC rectification |
+| Three-phase rectifiers | Half-wave rectification and full-wave bridge rectification |
+| Uncontrolled converters | Diode-based rectification and conduction intervals |
+| Controlled rectifiers | Thyristor (SCR) switching, gate signals, and firing-angle control |
+| Inverters | DC-to-AC conversion, bridge topologies, switching control, and AC output waveforms |
+| Load characteristics | Resistive (R) and resistive-inductive (RL) loads |
+| Waveform analysis | Input/output voltages, load currents, and semiconductor voltage/current waveforms |
+
+## Simulation Objectives
+
+- Model and analyze different power electronics circuit topologies.
+- Understand diode, thyristor, and inverter switching-device behavior.
+- Compare theoretical waveforms with MATLAB/Simulink simulation results.
+- Investigate the effect of resistive and inductive loads on output characteristics.
+- Examine the relationship between firing angle and converter behavior in controlled rectifiers.
+- Investigate inverter switching strategies, modulation (such as PWM, where applicable), and output waveform characteristics.
+- Analyze output voltage, current, ripple, and power-conversion characteristics where applicable.
+
+## Tools and Technologies
+
+- **MATLAB** — calculations, data analysis, and waveform visualization.
+- **Simulink** — circuit simulation and dynamic system modeling.
+- **Simscape Electrical** — electrical circuit components and power electronic devices, where required by the model.
+
+## Getting Started
+
+### Requirements
+
+- MATLAB and Simulink.
+- Simscape Electrical or the electrical library required by the selected model.
+- A MATLAB release compatible with the model file.
+
+### Running a Simulation
+
+1. Download or clone this repository.
+2. Open MATLAB and navigate to the folder containing the desired simulation model.
+3. Open the corresponding `.slx` file in Simulink.
+4. Review the circuit topology, component values, simulation settings, and gate signals (if applicable).
+5. Click **Run** to execute the simulation.
+6. Inspect the voltage and current waveforms using the Scope blocks or the model's configured measurement outputs.
+7. Modify circuit parameters to investigate their effects on the simulation results.
+
+## Suggested Repository Organization
+
+As the collection expands, models can be grouped by circuit topology and documented alongside their simulation results:
+
+```text
+power-electronics-simulations/
+├── single-phase-rectifiers/
+├── three-phase-rectifiers/
+├── controlled-rectifiers/
+├── inverters/
+├── simulation-results/
+└── README.md
+```
+
+This is a suggested folder structure; the actual uploaded models may have different filenames or be organized differently.
+
+## What to Look for in Each Model
+
+- **Circuit topology:** configuration of the power source, semiconductor devices, and load.
+- **Operating conditions:** source characteristics, load values, and simulation parameters.
+- **Switching behavior:** diode conduction, SCR triggering, inverter switching signals, and commutation where relevant.
+- **Simulation results:** output voltage and current, device waveforms, and their relationship to theoretical calculations.
+
+## Learning Outcomes
+
+Through these projects, I aim to strengthen my understanding of power converter operation, switching-device behavior, circuit analysis, and simulation-based engineering workflows. The repository serves as both a record of my coursework and a growing technical portfolio in power electronics.
+
+## Author
+
+**Hatice Nur Olgun**  
+Electrical and Electronics Engineering  
+Ankara Yıldırım Beyazıt University
+
+## Note
+
+These simulations are prepared for educational and engineering study purposes. Simulation results depend on the selected component models, circuit parameters, and solver settings. They should not be treated as validation of a physical hardware design without further testing.
